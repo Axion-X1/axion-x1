@@ -36,6 +36,12 @@ window.AXShop = (() => {
     pins: SV('<circle cx="20" cy="40" r="8" fill="#0bb4c8"/><circle cx="44" cy="40" r="8" fill="#0bb4c8"/><path d="M20 8v24M44 8v24"/>'),
     plate: SV('<rect x="10" y="30" width="44" height="14" rx="3" fill="#e08a3c"/><path d="M32 30V12c0-4 8-4 8 0v6"/>'),
     spindle: SV('<rect x="18" y="4" width="28" height="32" rx="4" fill="#0d1117"/><path d="M24 36h16l-3 10H27z" fill="#ffc635"/><path d="M32 46v14"/>'),
+    spoil: SV('<path d="M6 30l26-12 26 12-26 12z" fill="#cfd8dc"/><path d="M6 30v6l26 12 26-12v-6"/>'),
+    collet: SV('<path d="M20 8h24l-5 40H25z" fill="#ffc635"/><path d="M28 12v32M36 12v32"/><path d="M25 48h14v8H25z"/>'),
+    nut: SV('<path d="M32 8l20 12v24L32 56 12 44V20z" fill="#e0a64a"/><circle cx="32" cy="32" r="9" fill="#fff"/>'),
+    block: SV('<rect x="8" y="38" width="48" height="8" rx="2" fill="#9aa5b1"/><rect x="16" y="20" width="32" height="18" rx="3" fill="#0bb4c8"/><circle cx="24" cy="29" r="2.5" fill="#fff"/><circle cx="40" cy="29" r="2.5" fill="#fff"/>'),
+    fuse: SV('<rect x="10" y="24" width="44" height="16" rx="8" fill="#e3f7fa"/><path d="M4 32h6M54 32h6"/><path d="M18 32c4-6 8 6 12 0s8 6 12 0" stroke="#ff5a36"/>'),
+    studio: SV('<rect x="8" y="12" width="48" height="32" rx="4" fill="#0d1117"/><path d="M24 54h16M32 44v10"/>'),
     parts: SV('<circle cx="32" cy="32" r="14" fill="#ffc635"/><circle cx="32" cy="32" r="5" fill="#fff"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13 13l6 6M45 45l6 6M13 51l6-6M45 19l6-6"/>')
   };
   const iconFor = (p) => ICON[p.id] || ICON[p.cat] || (p.id === 'fr4d' ? ICON.material : ICON.parts);

@@ -397,3 +397,13 @@ html[dir=rtl] .hero-bg::after{background:linear-gradient(270deg,rgba(8,12,18,.9)
  .hero-bg::after,html[dir=rtl] .hero-bg::after{background:linear-gradient(0deg,rgba(8,12,18,.94) 0%,rgba(8,12,18,.78) 45%,rgba(8,12,18,.1) 80%)}
  .hero .wrap.herofg{padding-top:220px;padding-bottom:28px}.hcopy .sub{font-size:16px}}
 @media(min-width:701px){.bgs img{width:120%;left:auto;right:-4%}html[dir=rtl] .bgs img{right:auto;left:-4%}}
+
+/* ===== fixes ===== */
+.hero-bg .bgs img,html[dir=rtl] .hero-bg .bgs img{left:0;right:0;width:100%}
+.stat b bdi{white-space:nowrap}
+.stat b{font-size:clamp(22px,6vw,28px)}
+.fcols{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr)}
+footer a,footer span{overflow-wrap:normal}
+@media(max-width:800px){footer a,footer span{overflow-wrap:anywhere}}
+@media(max-width:600px){.ann p{white-space:normal;font-size:13px;line-height:1.35;text-overflow:clip}}
+@media(max-width:600px){.show{background:var(--ink)}.show .cap{padding:20px 16px}}
