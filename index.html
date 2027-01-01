@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AXION X1</title>
+<meta name="claude:search" content="Product website for AXION X1, a desktop CNC machine that mills, drills and cuts printed circuit boards, and its PCB Studio software. Visitors rotate a 3D view of the machine, read features, specifications and production times, browse accessories, download the software and send a quote request. Includes an admin dashboard to edit texts, prices, downloads, gallery and messages. Bright white, cyan, coral and yellow bands, in Arabic, English and French.">
+<meta name="description" content="AXION X1 — desktop CNC for printed circuit boards, with PCB Studio software.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div id="site">
+  <div class="ann" id="ann"></div>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#machine" aria-label="AXION X1">
+        <i><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M4 20 12 4l8 16" stroke="#0bb4c8"/><path d="M7.5 14h9" stroke="#ffc635"/><circle cx="12" cy="4" r="1.6" fill="#ff5a36" stroke="none"/></svg></i>
+        <span>AXION&nbsp;X1</span>
+      </a>
+      <nav class="main" id="nav"></nav>
+      <div class="langs" id="langs" role="group" aria-label="Language">
+        <button data-l="ar">عربي</button><button data-l="en">EN</button><button data-l="fr">FR</button>
+      </div>
+      <a class="btn b-ink cta" href="#contact" data-t="order">Order</a>
+    </div>
+  </header>
+
+  <section class="hero" id="machine">
+    <div class="wrap">
+      <div>
+        <span class="chip" data-t="kicker">Desktop CNC for printed circuit boards</span>
+        <h1 id="heroTitle">Your PCB lab, on your desk.</h1>
+        <p class="sub" id="heroSub"></p>
+        <div class="acts">
+          <a class="btn b-cyan" href="#contact" data-t="getQuote">Get a quote</a>
+          <a class="btn b-ghost" href="#software" data-t="getSoftware">Download PCB Studio</a>
+        </div>
+        <div class="price" id="price"></div>
+      </div>
+      <div class="hero-img"><img id="heroImg" src="img/hero_light.webp" alt="AXION X1 desktop PCB milling machine" fetchpriority="high"></div>
+    </div>
+    <div class="wrap wide1"><div class="stats" id="stats"></div></div>
+  </section>
+
+  <section class="band spin" id="view360">
+    <div class="wrap">
+      <div>
+        <div class="viewer" id="viewer" tabindex="0" aria-label="360° view of AXION X1: drag or use arrow keys">
+          <img id="spinImg" src="img/turn/t00.webp" alt="">
+          <span class="hint" data-t="drag">Drag to rotate</span>
+          <span class="load" id="spinLoad"></span>
+        </div>
+        <div class="ctl">
+          <button id="spinPrev" aria-label="Rotate left">◀</button>
+          <button id="spinPlay" data-t="play">Auto-rotate</button>
+          <button id="spinNext" aria-label="Rotate right">▶</button>
+        </div>
+      </div>
+      <div>
+        <h2 data-t="v360t">Look at every side</h2>
+        <p data-t="v360p">Rendered from the real AXION X1 CAD model: every rail, screw and motor is where it sits on the machine.</p>
+        <ul id="callouts"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="workflow">
+    <div class="wrap">
+      <h2 data-t="flowT">From file to finished board in four steps</h2>
+      <p class="lead" data-t="flowP">PCB Studio drives the whole job and tells you when to change a tool or connect the probe.</p>
+      <div class="flow-tabs" id="flowTabs" role="tablist"></div>
+      <div class="flow-body" id="flowBody"></div>
+    </div>
+  </section>
+
+  <section class="band" id="features" style="padding-top:0">
+    <div class="wrap">
+      <h2 data-t="featT">Built for fine copper work</h2>
+      <div class="grid feats" id="feats"></div>
+    </div>
+  </section>
+
+  <section class="show" aria-label="AXION X1">
+    <img id="showImg" src="img/hero_color.webp" alt="AXION X1 milling a circuit board panel" loading="lazy">
+    <div class="wrap"><div class="cap"><span class="chip" style="background:rgba(255,255,255,.2);color:#fff" data-t="showK">Real CAD model</span><h2 id="showT"></h2></div></div>
+  </section>
+
+  <section class="band soft" id="software">
+    <div class="wrap">
+      <div class="top2">
+        <div><span class="chip" style="background:rgba(11,180,200,.18);color:#7fe3ef">PCB Studio</span><h2 id="softT"></h2><p class="lead" id="softP"></p></div>
+        <ul id="softPts"></ul>
+      </div>
+      <div class="shots" id="shots"></div>
+      <div class="nav2"><button id="shPrev" aria-label="Previous">‹</button><button id="shNext" aria-label="Next">›</button></div>
+      <div class="dl" id="dl"></div>
+    </div>
+  </section>
+
+  <section class="band layersb" id="layers">
+    <div class="wrap">
+      <h2 data-t="layT">One, two or four layers</h2>
+      <p class="lead" style="color:#3b3000" data-t="layP">Double-sided boards flip on two registration pins. After each flip the tool hovers over holes already drilled so you can see the layers line up.</p>
+      <div class="lay" id="lay"></div>
+    </div>
+  </section>
+
+  <section class="band" id="speed">
+    <div class="wrap">
+      <h2 data-t="speedT">How long does a board take?</h2>
+      <p class="lead" data-t="speedP">Complete jobs, set-up and tool changes included, calculated from real PCB Studio programs.</p>
+      <div class="times" id="times"></div>
+      <div class="legend"><span><i style="background:var(--ink)"></i><span data-t="spA">Standard spindle, engraving at 150 mm/min</span></span><span><i style="background:var(--cyan)"></i><span data-t="spB">500 W brushless option, about 300 mm/min</span></span></div>
+    </div>
+  </section>
+
+  <section class="band" id="specs" style="padding-top:0">
+    <div class="wrap">
+      <h2 data-t="specT">Technical specifications</h2>
+      <div class="grid specs" id="specGrid"></div>
+    </div>
+  </section>
+
+  <section class="band" id="gallery" style="padding-top:0">
+    <div class="wrap">
+      <h2 data-t="galT">Gallery</h2>
+      <div class="grid gal" id="gal"></div>
+    </div>
+  </section>
+
+  <section class="band boxshop" id="shop">
+    <div class="wrap bs">
+      <div class="boxl"><h3 data-t="boxT">In the box</h3><ul id="box"></ul></div>
+      <div>
+        <h2 data-t="shopT">Tools and accessories</h2>
+        <p class="lead" data-t="shopP">Select what you need and send it with your quote request.</p>
+        <div class="grid prods" id="prods"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <h2 data-t="faqT">Questions</h2>
+      <div class="faq" id="faqList"></div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2 data-t="ctT">Order or ask us anything</h2>
+        <p style="font-size:18px" data-t="ctP">Tell us what you want to make. We answer with a price, delivery time and the right tools.</p>
+        <div class="ci" id="ci"></div>
+      </div>
+      <form id="form" novalidate>
+        <div class="two">
+          <label><span data-t="fName">Name</span><input id="fName" required autocomplete="name"></label>
+          <label><span data-t="fMail">Email or phone</span><input id="fMail" required autocomplete="email"></label>
+        </div>
+        <div class="two">
+          <label><span data-t="fType">Request</span>
+            <select id="fType"><option value="order" data-t="tOrder">Order AXION X1</option><option value="quote" data-t="tQuote">Quote</option><option value="support" data-t="tSupport">Support</option><option value="other" data-t="tOther">Other</option></select></label>
+          <label><span data-t="fOrg">Company / school (optional)</span><input id="fOrg" autocomplete="organization"></label>
+        </div>
+        <label><span data-t="fMsg">Message</span><textarea id="fMsg"></textarea></label>
+        <div id="fItems" class="note hidden"></div>
+        <div id="fNote" class="note hidden" role="status"></div>
+        <button class="btn b-ink" type="submit" data-t="send">Send request</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div><a class="logo" href="#machine" style="color:#fff">AXION&nbsp;X1</a><p style="margin-top:10px" data-t="foot">Desktop CNC and PCB Studio software for printed circuit boards.</p></div>
+      <div><h4 data-t="fProd">Product</h4><a href="#view360" data-t="n360">360° view</a><a href="#specs" data-t="nSpecs">Specifications</a><a href="#shop" data-t="nShop">Accessories</a></div>
+      <div><h4 data-t="fSoft">Software</h4><a href="#software">PCB Studio</a><a href="#layers" data-t="nLayers">Multi-layer</a><a href="#faq" data-t="nFaq">Questions</a></div>
+      <div><h4 data-t="fCo">Contact</h4><span id="fEmail"></span><span id="fPhone"></span></div>
+      <div class="bot"><span>© <span id="yr"></span> AXION X1</span><a href="#admin-panel" style="display:inline" data-t="admin">Admin</a></div>
+    </div>
+  </footer>
+</div>
+
+<div id="admin" class="hidden"></div>
+<div id="lb" class="lb hidden" role="dialog" aria-modal="true"><img id="lbImg" alt=""><button id="lbClose" aria-label="Close">✕</button></div>
+
+<script src="js/content.js"></script>
+<script src="js/store.js"></script>
+<script src="js/site.js"></script>
+<script src="js/admin.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
