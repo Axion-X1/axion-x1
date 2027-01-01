@@ -49,7 +49,6 @@ window.AX_DEFAULTS = {
     }
   },
   slides: [
-    { a: 'img/hero_light.webp' },
     { a: 'img/hero_color.webp' },
     { a: 'img/detail_spindle.webp' },
     { a: 'img/back.webp' },
