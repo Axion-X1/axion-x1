@@ -367,3 +367,33 @@ header.top .wrap.row1{gap:10px}
 @media(max-width:800px){.news{display:grid;gap:12px}.nrow{width:100%}}
 footer a,footer span{overflow-wrap:anywhere}
 html{scroll-padding-top:130px}
+
+/* ===== v3 hero: original layout over a full-width background slideshow ===== */
+.hero.hero-bg{position:relative;padding:0;background:#0b1218;overflow:hidden;min-height:clamp(520px,78vh,760px);display:flex;align-items:center}
+.bgs{position:absolute;inset:0}
+.bgs .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.bgs .slide.on{opacity:1}
+.bgs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;transform:scale(1.1);transition:transform 7s ease-out}
+.bgs .slide.on img{transform:scale(1)}
+html[dir=rtl] .bgs img{object-position:30% 50%}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,18,.9) 0%,rgba(8,12,18,.72) 38%,rgba(8,12,18,.15) 70%,rgba(8,12,18,0) 100%);pointer-events:none}
+html[dir=rtl] .hero-bg::after{background:linear-gradient(270deg,rgba(8,12,18,.9) 0%,rgba(8,12,18,.72) 38%,rgba(8,12,18,.15) 70%,rgba(8,12,18,0) 100%)}
+.hero .wrap.herofg{position:relative;z-index:2;display:block;width:100%;padding-top:60px;padding-bottom:60px}
+.hcopy{max-width:560px;color:#fff}
+.hcopy .chip{background:rgba(11,180,200,.22);color:#8ff0fb}
+.hcopy h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hcopy .sub{color:#d7e0e8;font-size:19px}
+.hcopy .acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.hcopy .b-ghost{color:#fff}
+.hcopy .price{color:#cfd8e3}.hcopy .price b{color:#fff}
+.sctl{display:flex;align-items:center;gap:12px;margin-top:34px}
+.sctl .sarr{position:static;transform:none;width:42px;height:42px;background:rgba(255,255,255,.16);color:#fff;font-size:24px}
+.sctl .sarr:hover{background:rgba(255,255,255,.3)}
+.sctl .dots{position:static;transform:none}
+.herostats{padding:22px 0 30px;background:linear-gradient(180deg,#f4f1ea,#fff)}
+.herostats .stats{margin-top:0}
+@media(max-width:700px){.hero.hero-bg{min-height:620px;align-items:flex-end}
+ .bgs img{object-position:60% 30%}
+ .hero-bg::after,html[dir=rtl] .hero-bg::after{background:linear-gradient(0deg,rgba(8,12,18,.94) 0%,rgba(8,12,18,.78) 45%,rgba(8,12,18,.1) 80%)}
+ .hero .wrap.herofg{padding-top:220px;padding-bottom:28px}.hcopy .sub{font-size:16px}}
+@media(min-width:701px){.bgs img{width:120%;left:auto;right:-4%}html[dir=rtl] .bgs img{right:auto;left:-4%}}

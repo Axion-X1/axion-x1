@@ -148,6 +148,8 @@
     $('#gal').innerHTML = d.gallery.map((g, i) => `<button data-i="${i}"><img src="${esc(g.img)}" alt="${esc(L(g.t))}" loading="lazy"><span>${esc(L(g.t))}</span></button>`).join('');
 
     $('#box').innerHTML = d.box.map((b) => `<li>${esc(L(b))}</li>`).join('');
+    $('#heroTitle').textContent = L(d.hero.title);
+    $('#heroSub').textContent = L(d.hero.sub);
     if (window.AXShop) AXShop.render(d, lang, T, L, esc);
 
     $('#faqList').innerHTML = d.faq.map((f) => `<details><summary>${esc(L(f.q))}</summary><p>${esc(L(f.a))}</p></details>`).join('');

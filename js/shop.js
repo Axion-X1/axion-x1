@@ -65,17 +65,14 @@ window.AXShop = (() => {
     return (D.slides || []).map((x, i) => ({ a: x.a, b: x.b, t: L(x.t) || (i === 0 ? L(D.hero.title) : ''), s: L(x.s) || (i === 0 ? L(D.hero.sub) : '') }));
   }
   function renderSlider() {
-    const sl = slides(), box = $('#slides');
-    box.innerHTML = sl.map((x, i) => `<div class="slide${i === si ? ' on' : ''}" role="group" aria-roledescription="slide" aria-label="${i + 1} / ${sl.length}" ${i === si ? '' : 'aria-hidden="true"'}>
-      <div class="pa"><img src="${esc(x.a)}" alt="" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}></div>
-      <div class="pb"><img src="${esc(x.b)}" alt="" loading="lazy"></div>
-      ${x.t ? `<div class="cap"><${i ? 'h2' : 'h1'} class="st">${esc(x.t)}</${i ? 'h2' : 'h1'}>${x.s ? `<p>${esc(x.s)}</p>` : ''}</div>` : ''}</div>`).join('');
+    const sl = D.slides || [];
+    $('#slides').innerHTML = sl.map((x, i) => `<div class="slide${i === si ? ' on' : ''}"><img src="${esc(x.a)}" alt="" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}></div>`).join('');
     $('#sDots').innerHTML = sl.map((_, i) => `<button role="tab" aria-selected="${i === si}" aria-label="${esc(t('slide'))} ${i + 1}" data-i="${i}"></button>`).join('');
   }
   function go(i) {
     const n = (D.slides || []).length; if (!n) return;
     si = ((i % n) + n) % n;
-    document.querySelectorAll('#slides .slide').forEach((el, k) => { el.classList.toggle('on', k === si); if (k === si) el.removeAttribute('aria-hidden'); else el.setAttribute('aria-hidden', 'true'); });
+    document.querySelectorAll('#slides .slide').forEach((el, k) => el.classList.toggle('on', k === si));
     document.querySelectorAll('#sDots button').forEach((b, k) => b.setAttribute('aria-selected', k === si));
   }
   function sAuto() { clearInterval(sTimer); if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; sTimer = setInterval(() => { if (!sPaused && !document.hidden) go(si + 1); }, 6000); }

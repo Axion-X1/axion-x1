@@ -102,7 +102,7 @@ window.AXAdmin = (() => {
         <div class="card"><h2>${esc(t('stats'))}</h2>${list('stats', (i) => `${i + 1}. ${get(`stats.${i}.v`)}`, (i, b) => F.text(b + '.v', t('value'), { dir: 'ltr' }) + F.text(b + '.u', t('unit'), { dir: 'ltr' }) + F.ml(b + '.l', t('label'), { wide: true }), () => ({ v: '', u: '', l: blankML() }))}</div>`;
     },
     slides() {
-      return list('slides', (i) => `${i + 1}. ${L(get(`slides.${i}.t`)) || (i === 0 ? L(get('hero.title')) : '')}`, (i, b) => F.img(b + '.a', t('imgA')) + F.img(b + '.b', t('imgB')) + F.ml(b + '.t', t('heroT'), { wide: true }) + F.ml(b + '.s', t('heroS'), { wide: true, area: true }), () => ({ a: '', b: '', t: blankML(), s: blankML() }));
+      return list('slides', (i) => `${i + 1}`, (i, b) => F.img(b + '.a', t('image')), () => ({ a: '' }));
     },
     pagesV() {
       return ['shipping', 'dealers', 'terms', 'privacy'].map((k) => `<div class="card"><h2>${esc(L(get(`pages.${k}.t`)) || k)}</h2><div class="fg">${F.ml(`pages.${k}.t`, t('name'), { wide: true })}${F.ml(`pages.${k}.b`, t('desc'), { wide: true, area: true })}</div></div>`).join('')

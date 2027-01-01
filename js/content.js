@@ -49,16 +49,11 @@ window.AX_DEFAULTS = {
     }
   },
   slides: [
-    { a: 'img/hero_light.webp', b: 'img/detail_pcb.webp', t: null, s: null },
-    { a: 'img/detail_spindle.webp', b: 'img/app/cam.webp',
-      t: { en: 'From Gerber to copper in one program', ar: 'من ملف Gerber إلى النحاس في برنامج واحد', fr: 'Du Gerber au cuivre dans un seul logiciel' },
-      s: { en: 'PCB Studio plans engraving, drilling and cutting, then drives the machine step by step.', ar: 'يخطط PCB Studio للحفر والثقب والقص، ثم يقود الماشينة خطوة بخطوة.', fr: 'PCB Studio prépare gravure, perçage et détourage, puis pilote la machine pas à pas.' } },
-    { a: 'img/back.webp', b: 'img/top.webp',
-      t: { en: 'Built like a machine tool', ar: 'مبنية مثل آلة تشغيل صناعية', fr: 'Construite comme une machine-outil' },
-      s: { en: '6061-T6 aluminium base, side walls and table; three NEMA 23 motors.', ar: 'قاعدة وجدران وطاولة من ألمنيوم 6061-T6، وثلاثة محركات NEMA 23.', fr: 'Base, flancs et table en aluminium 6061-T6 ; trois moteurs NEMA 23.' } },
-    { a: 'img/hero_color.webp', b: 'img/app/sim3d.webp',
-      t: { en: 'See the job before you cut', ar: 'شاهد المهمة قبل أن تقص', fr: 'Voyez le travail avant de couper' },
-      s: { en: '3D simulation of every tool path, with time estimate and pre-flight checklist.', ar: 'محاكاة ثلاثية الأبعاد لكل مسار أداة، مع تقدير الوقت وقائمة فحص قبل التشغيل.', fr: 'Simulation 3D de chaque trajectoire, estimation du temps et check-list avant départ.' } }
+    { a: 'img/hero_color.webp' },
+    { a: 'img/detail_spindle.webp' },
+    { a: 'img/back.webp' },
+    { a: 'img/detail_pcb.webp' },
+    { a: 'img/detail_controls.webp' }
   ],
   stats: [
     { v: '220 × 301', u: 'mm', l: { en: 'Working area', ar: 'مساحة العمل', fr: 'Zone de travail' } },
