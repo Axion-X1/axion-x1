@@ -397,3 +397,15 @@ html[dir=rtl] .hero-bg::after{background:linear-gradient(270deg,rgba(8,12,18,.9)
  .hero-bg::after,html[dir=rtl] .hero-bg::after{background:linear-gradient(0deg,rgba(8,12,18,.94) 0%,rgba(8,12,18,.78) 45%,rgba(8,12,18,.1) 80%)}
  .hero .wrap.herofg{padding-top:220px;padding-bottom:28px}.hcopy .sub{font-size:16px}}
 @media(min-width:701px){.bgs img{width:120%;left:auto;right:-4%}html[dir=rtl] .bgs img{right:auto;left:-4%}}
+
+/* ===== v4: original light hero, machine picture changes on the side ===== */
+.hero.v1{padding:56px 0 20px;background:linear-gradient(180deg,#eef9fb 0%,#fff 90%);display:block;min-height:0}
+.hero.v1 .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px;align-items:center}
+.hero.v1 .sub{font-size:19px;color:var(--ink2);max-width:46ch}
+.hero.v1 .acts{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.hero.v1 .hero-img{position:relative;aspect-ratio:16/10;border-radius:28px;overflow:hidden;background:#dfe4e8;box-shadow:0 30px 60px -36px rgba(13,17,23,.5)}
+.hero.v1 .bgs img{width:100%;left:0;right:auto;object-position:center}
+.hero.v1 .sctl{position:absolute;z-index:2;bottom:14px;inset-inline-start:14px;margin:0;padding:6px;border-radius:999px;background:rgba(13,17,23,.55);backdrop-filter:blur(6px)}
+.hero.v1 .sctl .sarr{width:36px;height:36px;font-size:20px}
+.herostats{padding:10px 0 30px;background:#fff}
+@media(max-width:900px){.hero.v1 .wrap{grid-template-columns:minmax(0,1fr)}.hero.v1{padding-top:32px}}
