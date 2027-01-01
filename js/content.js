@@ -14,11 +14,14 @@ window.AX_DEFAULTS = {
     priceNote: { en: 'Price on request', ar: 'السعر عند الطلب', fr: 'Prix sur demande' },
     announce: {
       on: true,
-      text: {
-        en: 'New: multi-layer boards (2, 4 … layers) now in PCB Studio',
-        ar: 'جديد: لوحات متعددة الطبقات (2، 4 … طبقات) في PCB Studio',
-        fr: 'Nouveau : cartes multicouches (2, 4 … couches) dans PCB Studio'
-      }
+      text: { en: '', ar: '', fr: '' },
+      list: [
+        { en: 'Multi-layer boards: 1, 2 and 4 layers with registration pins', ar: 'لوحات متعددة الطبقات: 1 و 2 و 4 طبقات مع مسامير التسجيل', fr: 'Cartes multicouches : 1, 2 et 4 couches avec pions de centrage' },
+        { en: 'Rigid 15 mm aluminium frame, HGR15 rails and SFU1605 ball screw', ar: 'هيكل ألمنيوم صلب 15 مم، سكك HGR15 ولولب كروي SFU1605', fr: 'Bâti aluminium 15 mm, rails HGR15 et vis à billes SFU1605' },
+        { en: 'PCB Studio software included: Gerber to finished board', ar: 'برنامج PCB Studio مرفق: من ملف Gerber إلى اللوحة الجاهزة', fr: 'Logiciel PCB Studio inclus : du Gerber à la carte finie' },
+        { en: 'Safety first: 40 mm emergency stop, limit switches, probe test', ar: 'الأمان أولًا: زر طوارئ 40 مم، حساسات نهاية الشوط، اختبار المجس', fr: 'Sécurité : arrêt d’urgence 40 mm, fins de course, test de sonde' },
+        { en: 'Optional 500 W brushless spindle for faster milling', ar: 'خيار مغزل بدون فرش 500W لحفر أسرع', fr: 'Option broche sans balais 500 W pour graver plus vite' }
+      ]
     },
     social: { youtube: '', facebook: '', instagram: '', linkedin: '' }
   },
@@ -45,6 +48,18 @@ window.AX_DEFAULTS = {
       fr: 'AXION X1 grave, perce et détoure vos circuits à partir de vos fichiers Gerber en moins d’une heure, guidée pas à pas par PCB Studio.'
     }
   },
+  slides: [
+    { a: 'img/hero_light.webp', b: 'img/detail_pcb.webp', t: null, s: null },
+    { a: 'img/detail_spindle.webp', b: 'img/app/cam.webp',
+      t: { en: 'From Gerber to copper in one program', ar: 'من ملف Gerber إلى النحاس في برنامج واحد', fr: 'Du Gerber au cuivre dans un seul logiciel' },
+      s: { en: 'PCB Studio plans engraving, drilling and cutting, then drives the machine step by step.', ar: 'يخطط PCB Studio للحفر والثقب والقص، ثم يقود الماشينة خطوة بخطوة.', fr: 'PCB Studio prépare gravure, perçage et détourage, puis pilote la machine pas à pas.' } },
+    { a: 'img/back.webp', b: 'img/top.webp',
+      t: { en: 'Built like a machine tool', ar: 'مبنية مثل آلة تشغيل صناعية', fr: 'Construite comme une machine-outil' },
+      s: { en: '6061-T6 aluminium base, side walls and table; three NEMA 23 motors.', ar: 'قاعدة وجدران وطاولة من ألمنيوم 6061-T6، وثلاثة محركات NEMA 23.', fr: 'Base, flancs et table en aluminium 6061-T6 ; trois moteurs NEMA 23.' } },
+    { a: 'img/hero_color.webp', b: 'img/app/sim3d.webp',
+      t: { en: 'See the job before you cut', ar: 'شاهد المهمة قبل أن تقص', fr: 'Voyez le travail avant de couper' },
+      s: { en: '3D simulation of every tool path, with time estimate and pre-flight checklist.', ar: 'محاكاة ثلاثية الأبعاد لكل مسار أداة، مع تقدير الوقت وقائمة فحص قبل التشغيل.', fr: 'Simulation 3D de chaque trajectoire, estimation du temps et check-list avant départ.' } }
+  ],
   stats: [
     { v: '220 × 301', u: 'mm', l: { en: 'Working area', ar: 'مساحة العمل', fr: 'Zone de travail' } },
     { v: '53', u: 'min', l: { en: '100 × 80 mm board, set-up included', ar: 'لوحة 100×80 مم مع التجهيز', fr: 'Carte 100 × 80 mm, réglage compris' } },
@@ -131,13 +146,30 @@ window.AX_DEFAULTS = {
     { en: 'Starter tools: V-bit, drills, 2 mm end mill', ar: 'أدوات البداية: ريشة V، بنط، فريزة 2 مم', fr: 'Outils de départ : fraise V, forets, fraise 2 mm' },
     { en: 'Low clamps and wrenches', ar: 'قامطات منخفضة ومفاتيح', fr: 'Brides basses et clés' }
   ],
+  categories: [
+    { id: 'machine', n: { en: 'CNC machine', ar: 'الماشينة', fr: 'Machine CNC' } },
+    { id: 'tools', n: { en: 'Mills and drills', ar: 'الريش والبنط', fr: 'Fraises et forets' } },
+    { id: 'material', n: { en: 'Board material', ar: 'ألواح الدارات', fr: 'Plaques' } },
+    { id: 'accessories', n: { en: 'Accessories', ar: 'الإكسسوارات', fr: 'Accessoires' } },
+    { id: 'parts', n: { en: 'Spare parts', ar: 'قطع الغيار', fr: 'Pièces détachées' } },
+    { id: 'software', n: { en: 'Software', ar: 'البرنامج', fr: 'Logiciel' } }
+  ],
   products: [
-    { id: 'vbit', img: '', name: { en: 'V-bit 30° · 0.1 mm', ar: 'ريشة V ‏30° · 0.1 مم', fr: 'Fraise V 30° · 0,1 mm' }, price: '', tag: { en: 'Engraving', ar: 'حفر', fr: 'Gravure' } },
-    { id: 'drills', img: '', name: { en: 'Drill set 0.6 – 1.2 mm', ar: 'طقم بنط 0.6 – 1.2 مم', fr: 'Jeu de forets 0,6 – 1,2 mm' }, price: '', tag: { en: 'Drilling', ar: 'ثقب', fr: 'Perçage' } },
-    { id: 'endmill', img: '', name: { en: 'End mill 2 mm', ar: 'فريزة 2 مم', fr: 'Fraise 2 mm' }, price: '', tag: { en: 'Outline', ar: 'قص', fr: 'Détourage' } },
-    { id: 'fr4', img: '', name: { en: 'FR-4 copper-clad boards', ar: 'ألواح FR-4 نحاسية', fr: 'Plaques FR-4 cuivrées' }, price: '', tag: { en: 'Material', ar: 'مواد', fr: 'Matière' } },
-    { id: 'pins', img: '', name: { en: 'Registration pin kit Ø3', ar: 'طقم مسامير تسجيل Ø3', fr: 'Kit de pions Ø3' }, price: '', tag: { en: 'Double-sided', ar: 'ثنائي الوجه', fr: 'Double face' } },
-    { id: 'spindle', img: '', name: { en: '500 W brushless spindle upgrade', ar: 'ترقية مغزل بدون فرش 500W', fr: 'Broche sans balais 500 W' }, price: '', tag: { en: 'Upgrade', ar: 'ترقية', fr: 'Évolution' } }
+    { id: 'axion', cat: 'machine', img: 'img/hero_light.webp', name: { en: 'AXION X1 desktop PCB CNC', ar: 'ماشينة AXION X1 للدارات المطبوعة', fr: 'CNC de bureau AXION X1' }, price: '', tag: { en: 'Machine', ar: 'ماشينة', fr: 'Machine' } },
+    { id: 'spindle', cat: 'machine', img: '', name: { en: '500 W brushless spindle upgrade', ar: 'ترقية مغزل بدون فرش 500W', fr: 'Broche sans balais 500 W' }, price: '', tag: { en: 'Upgrade', ar: 'ترقية', fr: 'Évolution' } },
+    { id: 'vbit', cat: 'tools', img: '', name: { en: 'V-bit 30° · 0.1 mm', ar: 'ريشة V ‏30° · 0.1 مم', fr: 'Fraise V 30° · 0,1 mm' }, price: '', tag: { en: 'Engraving', ar: 'حفر', fr: 'Gravure' } },
+    { id: 'drills', cat: 'tools', img: '', name: { en: 'Drill set 0.6 – 1.2 mm', ar: 'طقم بنط 0.6 – 1.2 مم', fr: 'Jeu de forets 0,6 – 1,2 mm' }, price: '', tag: { en: 'Drilling', ar: 'ثقب', fr: 'Perçage' } },
+    { id: 'endmill', cat: 'tools', img: '', name: { en: 'End mill 2 mm', ar: 'فريزة 2 مم', fr: 'Fraise 2 mm' }, price: '', tag: { en: 'Outline', ar: 'قص', fr: 'Détourage' } },
+    { id: 'fr4', cat: 'material', img: '', name: { en: 'FR-4 copper-clad board, single-sided', ar: 'لوح FR-4 نحاسي وجه واحد', fr: 'Plaque FR-4 cuivrée simple face' }, price: '', tag: { en: '1 layer', ar: 'طبقة واحدة', fr: '1 couche' } },
+    { id: 'fr4d', cat: 'material', img: '', name: { en: 'FR-4 copper-clad board, double-sided', ar: 'لوح FR-4 نحاسي وجهان', fr: 'Plaque FR-4 cuivrée double face' }, price: '', tag: { en: '2 layers', ar: 'طبقتان', fr: '2 couches' } },
+    { id: 'pins', cat: 'accessories', img: '', name: { en: 'Registration pin kit Ø3', ar: 'طقم مسامير تسجيل Ø3', fr: 'Kit de pions Ø3' }, price: '', tag: { en: 'Double-sided', ar: 'ثنائي الوجه', fr: 'Double face' } },
+    { id: 'plate', cat: 'accessories', img: '', name: { en: 'Copper touch plate and probe cable', ar: 'لوح لمس نحاسي وكابل المجس', fr: 'Plaque de palpage cuivre et câble' }, price: '', tag: { en: 'Probe', ar: 'المجس', fr: 'Sonde' } },
+    { id: 'spoil', cat: 'parts', img: '', name: { en: 'Spoilboard HPL 3.5 mm', ar: 'لوح تضحية HPL ‏3.5 مم', fr: 'Martyr HPL 3,5 mm' }, price: '', tag: { en: 'Table', ar: 'الطاولة', fr: 'Table' } },
+    { id: 'collet', cat: 'parts', img: '', name: { en: 'ER11 collet 3.175 mm', ar: 'ماسك ER11 ‏3.175 مم', fr: 'Pince ER11 3,175 mm' }, price: '', tag: { en: 'Spindle', ar: 'المغزل', fr: 'Broche' } },
+    { id: 'nut', cat: 'parts', img: '', name: { en: 'T8 anti-backlash brass nut', ar: 'صامولة نحاسية T8 مانعة للارتداد', fr: 'Écrou laiton T8 anti-jeu' }, price: '', tag: { en: 'X / Z axis', ar: 'المحور X / Z', fr: 'Axe X / Z' } },
+    { id: 'block', cat: 'parts', img: '', name: { en: 'MGN12H carriage block', ar: 'عربة انزلاق MGN12H', fr: 'Patin MGN12H' }, price: '', tag: { en: 'Linear guide', ar: 'دليل خطي', fr: 'Guidage' } },
+    { id: 'fuse', cat: 'parts', img: '', name: { en: 'Fuse T6.3 A (pack)', ar: 'فيوز T6.3A (علبة)', fr: 'Fusible T6,3 A (lot)' }, price: '', tag: { en: 'Electronics', ar: 'إلكترونيات', fr: 'Électronique' } },
+    { id: 'studio', cat: 'software', img: 'img/app/cam.webp', name: { en: 'PCB Studio (Windows)', ar: 'برنامج PCB Studio (ويندوز)', fr: 'PCB Studio (Windows)' }, price: '', tag: { en: 'Included with the machine', ar: 'مرفق مع الماشينة', fr: 'Inclus avec la machine' } }
   ],
   gallery: [
     { img: 'img/detail_spindle.webp', t: { en: 'ER11 spindle over a milled panel', ar: 'مغزل ER11 فوق لوحة مفروزة', fr: 'Broche ER11 au-dessus d’un panneau gravé' } },
@@ -146,6 +178,38 @@ window.AX_DEFAULTS = {
     { img: 'img/side.webp', t: { en: 'Side view', ar: 'منظر جانبي', fr: 'Vue de côté' } },
     { img: 'img/front.webp', t: { en: 'Front view', ar: 'منظر أمامي', fr: 'Vue de face' } },
     { img: 'img/top.webp', t: { en: 'Top view', ar: 'منظر علوي', fr: 'Vue de dessus' } }
+  ],
+  pages: {
+    shipping: {
+      t: { en: 'Shipping and payment', ar: 'الشحن والدفع', fr: 'Livraison et paiement' },
+      b: { en: 'We deliver in Algeria. The delivery cost, time and the payment methods are confirmed in writing with your quote, before you pay anything.', ar: 'نوصل داخل الجزائر. تُؤكَّد تكلفة التوصيل ومدته وطرق الدفع كتابيًا مع عرض السعر، قبل أن تدفع أي شيء.', fr: 'Nous livrons en Algérie. Le coût, le délai et les moyens de paiement sont confirmés par écrit avec votre devis, avant tout paiement.' } },
+    dealers: {
+      t: { en: 'Dealers', ar: 'الموزّعون', fr: 'Revendeurs' },
+      b: { en: 'Schools, fab labs and electronics shops can become AXION X1 dealers. Send us a request with the type “Dealer” and tell us about your shop or lab.', ar: 'يمكن للمدارس ومخابر التصنيع ومحلات الإلكترونيات أن تصبح موزّعًا لـ AXION X1. أرسل طلبًا من نوع «موزّع» وعرّفنا بمحلك أو مخبرك.', fr: 'Écoles, fab labs et boutiques d’électronique peuvent devenir revendeurs AXION X1. Envoyez une demande de type « Revendeur » en présentant votre activité.' } },
+    terms: {
+      t: { en: 'Terms and conditions', ar: 'الشروط والأحكام', fr: 'Conditions générales' },
+      b: { en: 'Prices on this site are given on request. An order is final once we have confirmed the price, delivery and payment in writing. Use the machine as described in its manual: keep the emergency stop reachable and never leave it running unattended.', ar: 'الأسعار في هذا الموقع تُعطى عند الطلب. يصبح الطلب نهائيًا بعد أن نؤكد السعر والتوصيل والدفع كتابيًا. استعمل الماشينة كما يصف دليلها: اترك زر الطوارئ في متناول يدك ولا تتركها تعمل دون مراقبة.', fr: 'Les prix sont communiqués sur demande. Une commande est ferme après confirmation écrite du prix, de la livraison et du paiement. Utilisez la machine selon son manuel : arrêt d’urgence à portée de main, jamais sans surveillance.' } },
+    privacy: {
+      t: { en: 'Privacy policy', ar: 'سياسة الخصوصية', fr: 'Politique de confidentialité' },
+      b: { en: 'We keep only what you send us: your name, contact details and message, and your email and password if you create an account. We use them to answer you and handle your order, and never sell them. Your language and cart are kept in your own browser. Ask us by email to see or delete your data.', ar: 'لا نحتفظ إلا بما ترسله لنا: اسمك ووسيلة التواصل ورسالتك، وبريدك وكلمة مرورك إذا أنشأت حسابًا. نستعملها للرد عليك ومعالجة طلبك، ولا نبيعها أبدًا. لغتك وسلتك تُحفظان في متصفحك فقط. راسلنا بالبريد لرؤية بياناتك أو حذفها.', fr: 'Nous conservons seulement ce que vous nous envoyez : nom, coordonnées, message, et e-mail et mot de passe si vous créez un compte. Ils servent à vous répondre et traiter votre commande, jamais à être vendus. Langue et panier restent dans votre navigateur. Écrivez-nous pour consulter ou supprimer vos données.' } }
+  },
+  promises: [
+    { i: 'soft', t: { en: 'PCB Studio included', ar: 'برنامج PCB Studio مرفق', fr: 'PCB Studio inclus' } },
+    { i: 'lang', t: { en: 'Support in Arabic, French, English', ar: 'دعم بالعربية والفرنسية والإنجليزية', fr: 'Assistance en arabe, français, anglais' } },
+    { i: 'price', t: { en: 'Price confirmed before you pay', ar: 'السعر يُؤكَّد قبل الدفع', fr: 'Prix confirmé avant paiement' } },
+    { i: 'alu', t: { en: 'Aluminium 6061-T6 frame', ar: 'هيكل ألمنيوم 6061-T6', fr: 'Bâti aluminium 6061-T6' } }
+  ],
+  inside: [
+    { img: 'img/detail_controls.webp', t: { en: 'Control panel', ar: 'لوحة التحكم', fr: 'Panneau de commande' }, d: { en: '40 mm emergency stop, lit start and stop buttons and the probe jack, grouped within reach.', ar: 'زر طوارئ 40 مم، زرّا تشغيل وإيقاف مضيئان، ومقبس المجس، مجمّعة في متناول يدك.', fr: 'Arrêt d’urgence 40 mm, boutons marche/arrêt lumineux et prise de sonde, à portée de main.' } },
+    { img: 'img/detail_wheel.webp', t: { en: 'Handwheels', ar: 'المقابض اليدوية', fr: 'Manivelles' }, d: { en: 'Move X, Y and Z by hand to set the origin, with the motors off.', ar: 'حرّك X و Y و Z يدويًا لضبط نقطة البداية والمحركات متوقفة.', fr: 'Déplacez X, Y et Z à la main pour régler l’origine, moteurs coupés.' } },
+    { img: 'img/detail_spindle.webp', t: { en: 'ER11 spindle', ar: 'مغزل ER11', fr: 'Broche ER11' }, d: { en: 'RS-775 24 V spindle up to 20,000 rpm with an ER11 collet for 3.175 mm tools.', ar: 'مغزل RS-775 بجهد 24V حتى 20,000 د/د مع ماسك ER11 لأدوات 3.175 مم.', fr: 'Broche RS-775 24 V jusqu’à 20 000 tr/min, pince ER11 pour outils 3,175 mm.' } },
+    { img: 'img/back.webp', t: { en: 'Rear panel', ar: 'اللوح الخلفي', fr: 'Face arrière' }, d: { en: 'USB-B to the computer, 24 V input with fuse, and an 80 mm exhaust fan for the electronics.', ar: 'منفذ USB-B للحاسوب، مدخل 24V مع فيوز، ومروحة شفط 80 مم للإلكترونيات.', fr: 'USB-B vers l’ordinateur, entrée 24 V avec fusible et extracteur 80 mm.' } }
+  ],
+  uses: [
+    { img: 'img/board_ne555.webp', t: { en: 'Prototypes in an afternoon', ar: 'نماذج أولية في ظهيرة واحدة', fr: 'Prototypes en un après-midi' }, d: { en: 'A 55 × 40 mm NE555 board takes about 24 minutes, drilling included.', ar: 'لوحة NE555 بمقاس 55 × 40 مم تستغرق حوالي 24 دقيقة مع الثقب.', fr: 'Une carte NE555 de 55 × 40 mm prend environ 24 minutes, perçage compris.' } },
+    { img: 'img/panel.webp', t: { en: 'Small batches on one panel', ar: 'دفعات صغيرة على لوح واحد', fr: 'Petites séries sur un panneau' }, d: { en: 'Place several boards on one copper sheet up to 200 × 300 mm and cut them out at the end.', ar: 'ضع عدة لوحات على لوح نحاسي واحد حتى 200 × 300 مم واقطعها في النهاية.', fr: 'Plusieurs cartes sur une plaque jusqu’à 200 × 300 mm, détourées à la fin.' } },
+    { img: 'img/app/projects_ar.webp', t: { en: 'Schools and fab labs', ar: 'المدارس ومخابر التصنيع', fr: 'Écoles et fab labs' }, d: { en: 'PCB Studio speaks Arabic, French and English and guides students step by step.', ar: 'يتحدث PCB Studio العربية والفرنسية والإنجليزية ويرشد الطلبة خطوة بخطوة.', fr: 'PCB Studio parle arabe, français et anglais et guide les élèves pas à pas.' } },
+    { img: 'img/app/analysis.webp', t: { en: 'Repairs and custom parts', ar: 'الإصلاح والقطع الخاصة', fr: 'Réparations et pièces sur mesure' }, d: { en: 'Import Gerber files from KiCad, EasyEDA or Altium and check them before cutting.', ar: 'استورد ملفات Gerber من KiCad أو EasyEDA أو Altium وافحصها قبل القص.', fr: 'Importez des Gerber de KiCad, EasyEDA ou Altium et vérifiez-les avant usinage.' } }
   ],
   faq: [
     { q: { en: 'Which design software can I use?', ar: 'ما برامج التصميم التي يمكنني استعمالها؟', fr: 'Quels logiciels de conception utiliser ?' },

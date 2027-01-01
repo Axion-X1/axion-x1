@@ -7,11 +7,11 @@ window.AXAdmin = (() => {
   try { ui = localStorage.getItem('ax_admin_ui') || 'ar'; } catch (e) {}
 
   const S = {
-    ar: { title: 'لوحة التحكم', overview: 'نظرة عامة', general: 'الواجهة والأسعار', features: 'المزايا', workflow: 'خطوات العمل', software: 'البرنامج والتحميل', layers: 'الطبقات والأوقات', specs: 'المواصفات', shop: 'المتجر والعلبة', gallery: 'المعرض', faq: 'الأسئلة', messages: 'الرسائل', settings: 'الإعدادات',
+    ar: { title: 'لوحة التحكم', slides: 'الشرائح المتحركة', pagesV: 'الصفحات والأقسام', promises: 'شريط المزايا', icon: 'الأيقونة', imgA: 'الصورة الأولى (الماشينة)', imgB: 'الصورة الثانية', inside: 'من داخل الماشينة', uses: 'ماذا يمكنك أن تصنع', cat: 'الفئة', cats: 'فئات المتجر', overview: 'نظرة عامة', general: 'الواجهة والأسعار', features: 'المزايا', workflow: 'خطوات العمل', software: 'البرنامج والتحميل', layers: 'الطبقات والأوقات', specs: 'المواصفات', shop: 'المتجر والعلبة', gallery: 'المعرض', faq: 'الأسئلة', messages: 'الرسائل', settings: 'الإعدادات',
       save: 'حفظ ونشر', saved: 'تم الحفظ والنشر', preview: 'معاينة الموقع', unsaved: 'تغييرات غير محفوظة', back: 'العودة للموقع', editIn: 'لغة التحرير', add: '+ إضافة', del: 'حذف', up: 'أعلى', down: 'أسفل',
       login: 'دخول', password: 'كلمة المرور', wrong: 'كلمة المرور غير صحيحة', logout: 'خروج', loading: 'جارٍ التحميل…',
       noRights: 'ليس لديك صلاحية التعديل على هذا الموقع. اطلب من المالك أن يمنحك صلاحية المحرّر.', staticMode: 'وضع المعاينة: يمكنك التعديل والمعاينة وتصدير الملف content.json، لكن الحفظ يحتاج استضافة الموقع مع مجلد api.',
-      mode: 'التخزين', modes: { php: 'خادم PHP (الاستضافة)', db: 'قاعدة بيانات المعاينة', static: 'بدون تخزين' },
+      mode: 'التخزين', modes: { supabase: 'Supabase (حسابات وطلبات)', php: 'خادم PHP (الاستضافة)', db: 'قاعدة بيانات المعاينة', static: 'بدون تخزين' },
       kNew: 'رسائل جديدة', kAll: 'كل الرسائل', kProd: 'منتجات', kGal: 'صور المعرض', lastSave: 'آخر حفظ', never: 'لم يُحفظ بعد في هذه الجلسة',
       quick: 'اختصارات', tips: 'كل النصوص لها ثلاث لغات. اختر لغة التحرير من الأعلى ثم عدّل الحقول، ثم اضغط «حفظ ونشر».',
       heroT: 'العنوان الرئيسي', heroS: 'النص تحت العنوان', heroImg: 'صورة الواجهة', showImg: 'الصورة العريضة الملوّنة', ann: 'شريط الإعلان', annOn: 'إظهار شريط الإعلان', annT: 'نص الإعلان',
@@ -29,11 +29,11 @@ window.AXAdmin = (() => {
       pw: 'تغيير كلمة المرور', oldPw: 'كلمة المرور الحالية', newPw: 'كلمة المرور الجديدة (8 أحرف على الأقل)', pwOk: 'تم تغيير كلمة المرور', pwOnly: 'تغيير كلمة المرور متاح على الموقع المستضاف فقط.',
       backup: 'النسخ الاحتياطي', export: 'نسخ المحتوى (JSON)', copied: 'تم النسخ', copyHint: 'حدّد النص وانسخه', expHelp: 'احفظ النص المنسوخ في ملف content.json لتستعمله كنسخة احتياطية أو على استضافة بدون PHP.', ok: 'نعم', cancel: 'إلغاء', import: 'استيراد ملف JSON', reset: 'استعادة المحتوى الافتراضي', confirmReset: 'استبدال كل المحتوى بالمحتوى الافتراضي؟ (لن يُحفظ حتى تضغط حفظ)', imported: 'تم الاستيراد، راجع ثم احفظ', badJson: 'ملف غير صالح',
       leave: 'لديك تغييرات غير محفوظة. الخروج بدونها؟', colors: { cyan: 'أزرق سماوي', coral: 'مرجاني', sun: 'أصفر', ink: 'داكن' } },
-    en: { title: 'Dashboard', overview: 'Overview', general: 'Hero and prices', features: 'Features', workflow: 'Workflow', software: 'Software and download', layers: 'Layers and times', specs: 'Specifications', shop: 'Shop and box', gallery: 'Gallery', faq: 'FAQ', messages: 'Messages', settings: 'Settings',
+    en: { title: 'Dashboard', slides: 'Hero slides', pagesV: 'Pages and sections', promises: 'Promise strip', icon: 'Icon', imgA: 'First image (machine)', imgB: 'Second image', inside: 'Inside the machine', uses: 'What you can make', cat: 'Category', cats: 'Shop categories', overview: 'Overview', general: 'Hero and prices', features: 'Features', workflow: 'Workflow', software: 'Software and download', layers: 'Layers and times', specs: 'Specifications', shop: 'Shop and box', gallery: 'Gallery', faq: 'FAQ', messages: 'Messages', settings: 'Settings',
       save: 'Save and publish', saved: 'Saved and published', preview: 'Preview site', unsaved: 'Unsaved changes', back: 'Back to site', editIn: 'Editing language', add: '+ Add', del: 'Delete', up: 'Up', down: 'Down',
       login: 'Sign in', password: 'Password', wrong: 'Wrong password', logout: 'Sign out', loading: 'Loading…',
       noRights: 'You do not have edit rights on this site. Ask the owner to make you an Editor.', staticMode: 'Preview mode: you can edit, preview and export content.json, but saving needs the hosted site with its api folder.',
-      mode: 'Storage', modes: { php: 'PHP server (hosting)', db: 'Preview database', static: 'No storage' },
+      mode: 'Storage', modes: { supabase: 'Supabase (accounts and orders)', php: 'PHP server (hosting)', db: 'Preview database', static: 'No storage' },
       kNew: 'New messages', kAll: 'All messages', kProd: 'Products', kGal: 'Gallery images', lastSave: 'Last save', never: 'Not saved yet in this session',
       quick: 'Shortcuts', tips: 'Every text has three languages. Choose the editing language at the top, edit the fields, then press “Save and publish”.',
       heroT: 'Main title', heroS: 'Text under the title', heroImg: 'Hero image', showImg: 'Wide colour image', ann: 'Announcement bar', annOn: 'Show the announcement bar', annT: 'Announcement text',
@@ -96,9 +96,18 @@ window.AXAdmin = (() => {
     },
     general() {
       return `<div class="card"><h2>${esc(t('heroT'))}</h2><div class="fg">${F.ml('hero.title', t('heroT'), { wide: true })}${F.ml('hero.sub', t('heroS'), { wide: true, area: true })}${F.img('hero.img', t('heroImg'))}${F.img('showImg', t('showImg'))}</div></div>
-        <div class="card"><h2>${esc(t('ann'))}</h2><div class="fg">${F.bool('settings.announce.on', t('annOn'))}${F.ml('settings.announce.text', t('annT'), { wide: true })}</div></div>
+        <div class="card"><h2>${esc(t('ann'))}</h2><div class="fg">${F.bool('settings.announce.on', t('annOn'))}</div>${list('settings.announce.list', (i) => `${t('annT')} ${i + 1}`, (i, b) => F.ml(b, t('annT'), { wide: true }), blankML)}</div>
+        <div class="card"><h2>${esc(t('promises'))}</h2>${list('promises', (i) => L(get(`promises.${i}.t`)) || '—', (i, b) => F.select(b + '.i', t('icon'), [['soft', 'PCB Studio'], ['lang', '🌐'], ['price', '%'], ['alu', '▣']]) + F.ml(b + '.t', t('label'), { wide: true }), () => ({ i: 'soft', t: blankML() }))}</div>
         <div class="card"><h2>${esc(t('price'))}</h2><div class="fg">${F.text('settings.priceMachine', t('price'), { dir: 'ltr' })}${F.text('settings.currency', t('currency'), { dir: 'ltr' })}${F.ml('settings.priceNote', t('priceNote'))}</div></div>
         <div class="card"><h2>${esc(t('stats'))}</h2>${list('stats', (i) => `${i + 1}. ${get(`stats.${i}.v`)}`, (i, b) => F.text(b + '.v', t('value'), { dir: 'ltr' }) + F.text(b + '.u', t('unit'), { dir: 'ltr' }) + F.ml(b + '.l', t('label'), { wide: true }), () => ({ v: '', u: '', l: blankML() }))}</div>`;
+    },
+    slides() {
+      return list('slides', (i) => `${i + 1}. ${L(get(`slides.${i}.t`)) || (i === 0 ? L(get('hero.title')) : '')}`, (i, b) => F.img(b + '.a', t('imgA')) + F.img(b + '.b', t('imgB')) + F.ml(b + '.t', t('heroT'), { wide: true }) + F.ml(b + '.s', t('heroS'), { wide: true, area: true }), () => ({ a: '', b: '', t: blankML(), s: blankML() }));
+    },
+    pagesV() {
+      return ['shipping', 'dealers', 'terms', 'privacy'].map((k) => `<div class="card"><h2>${esc(L(get(`pages.${k}.t`)) || k)}</h2><div class="fg">${F.ml(`pages.${k}.t`, t('name'), { wide: true })}${F.ml(`pages.${k}.b`, t('desc'), { wide: true, area: true })}</div></div>`).join('')
+        + `<div class="card"><h2>${esc(t('inside'))}</h2>${list('inside', (i) => L(get(`inside.${i}.t`)) || '—', (i, b) => F.img(b + '.img', t('image')) + F.ml(b + '.t', t('name')) + F.ml(b + '.d', t('desc'), { wide: true, area: true }), () => ({ img: '', t: blankML(), d: blankML() }))}</div>`
+        + `<div class="card"><h2>${esc(t('uses'))}</h2>${list('uses', (i) => L(get(`uses.${i}.t`)) || '—', (i, b) => F.img(b + '.img', t('image')) + F.ml(b + '.t', t('name')) + F.ml(b + '.d', t('desc'), { wide: true, area: true }), () => ({ img: '', t: blankML(), d: blankML() }))}</div>`;
     },
     features() {
       const cols = ['cyan', 'coral', 'sun', 'ink'].map((c) => [c, t('colors')[c]]);
@@ -121,7 +130,8 @@ window.AXAdmin = (() => {
       return list('specs', (i) => L(get(`specs.${i}.g`)) || t('group'), (i, b) => F.ml(b + '.g', t('group'), { wide: true }) + `<div class="wide" style="grid-column:1/-1"><b style="font-size:13px;color:var(--ink2)">${esc(t('rows'))}</b>${list(b + '.rows', (j) => L(get(`${b}.rows.${j}.0`)) || t('row'), (j, rb) => F.ml(rb + '.0', t('key')) + F.ml(rb + '.1', t('val')), () => [blankML(), blankML()])}</div>`, () => ({ g: blankML(), rows: [] }));
     },
     shop() {
-      return `<div class="card"><h2>${esc(t('products'))}</h2>${list('products', (i) => L(get(`products.${i}.name`)) || '—', (i, b) => F.ml(b + '.name', t('name')) + F.ml(b + '.tag', t('tag')) + F.text(b + '.price', t('pprice'), { dir: 'ltr' }) + F.text(b + '.id', t('id'), { dir: 'ltr' }) + F.img(b + '.img', t('image')), () => ({ id: 'p' + Date.now().toString(36), img: '', name: blankML(), tag: blankML(), price: '' }))}</div>
+      return `<div class="card"><h2>${esc(t('products'))}</h2>${list('products', (i) => L(get(`products.${i}.name`)) || '—', (i, b) => F.ml(b + '.name', t('name')) + F.select(b + '.cat', t('cat'), (W.categories || []).map((c) => [c.id, L(c.n)])) + F.ml(b + '.tag', t('tag')) + F.text(b + '.price', t('pprice'), { dir: 'ltr' }) + F.text(b + '.id', t('id'), { dir: 'ltr' }) + F.img(b + '.img', t('image')), () => ({ id: 'p' + Date.now().toString(36), cat: 'accessories', img: '', name: blankML(), tag: blankML(), price: '' }))}</div>
+        <div class="card"><h2>${esc(t('cats'))}</h2>${list('categories', (i) => L(get(`categories.${i}.n`)) || '—', (i, b) => F.text(b + '.id', t('id'), { dir: 'ltr' }) + F.ml(b + '.n', t('name')), () => ({ id: 'c' + Date.now().toString(36), n: blankML() }))}</div>
         <div class="card"><h2>${esc(t('box'))}</h2>${list('box', (i) => `${t('item')} ${i + 1}`, (i, b) => F.ml(b, t('item'), { wide: true }), blankML)}</div>`;
     },
     gallery() {
@@ -144,8 +154,8 @@ window.AXAdmin = (() => {
         <div class="card"><h2>${esc(t('backup'))}</h2><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn b-cyan" id="exp" style="min-height:40px;font-size:14px">${esc(t('export'))}</button><label class="btn b-ghost" style="min-height:40px;font-size:14px">${esc(t('import'))}<input type="file" id="imp" accept=".json,application/json" hidden></label><button class="btn b-ghost" id="rst" style="min-height:40px;font-size:14px;color:var(--coral)">${esc(t('reset'))}</button></div><textarea id="expTa" class="hidden" dir="ltr" readonly style="margin-top:12px;min-height:200px;font:12px/1.4 monospace"></textarea><p style="font-size:13px;color:var(--ink2);margin:8px 0 0">${esc(t('expHelp'))}</p></div>`;
     }
   };
-  const NAV = ['overview', 'messages', 'general', 'features', 'workflow', 'software', 'layers', 'specs', 'shop', 'gallery', 'faq', 'settings'];
-  const NAVI = { overview: '◎', messages: '✉', general: '★', features: '◆', workflow: '➜', software: '⬇', layers: '≡', specs: '⚙', shop: '🛒', gallery: '▣', faq: '?', settings: '⚑' };
+  const NAV = ['overview', 'messages', 'general', 'slides', 'features', 'workflow', 'software', 'layers', 'shop', 'gallery', 'pagesV', 'faq', 'settings'];
+  const NAVI = { slides: '▶', pagesV: '☰', overview: '◎', messages: '✉', general: '★', features: '◆', workflow: '➜', software: '⬇', layers: '≡', specs: '⚙', shop: '🛒', gallery: '▣', faq: '?', settings: '⚑' };
 
   function msgCard(m) {
     const date = m.at ? new Date(m.at).toLocaleString() : '';
@@ -166,7 +176,7 @@ window.AXAdmin = (() => {
     document.documentElement.lang = ui;
     root().innerHTML = `<div class="ad"><aside><a class="logo" href="#machine">AXION&nbsp;X1</a>
       ${NAV.map((k) => `<button data-go="${k}" aria-current="${view === k}"><span aria-hidden="true">${NAVI[k]}</span>${esc(t(k))}${k === 'messages' && n ? `<span class="dot">${n}</span>` : ''}</button>`).join('')}
-      <span class="sp"></span><button data-ui="${ui === 'ar' ? 'en' : 'ar'}">🌐 ${ui === 'ar' ? 'English' : 'العربية'}</button>${AXStore.mode === 'php' ? `<button data-logout="1">⎋ ${esc(t('logout'))}</button>` : ''}</aside>
+      <span class="sp"></span><button data-ui="${ui === 'ar' ? 'en' : 'ar'}">🌐 ${ui === 'ar' ? 'English' : 'العربية'}</button>${AXStore.mode === 'php' || AXStore.mode === 'supabase' ? `<button data-logout="1">⎋ ${esc(t('logout'))}</button>` : ''}</aside>
       <main><div class="adbar"><h1>${esc(t(view))}</h1><span id="adDirty" class="dirty ${dirty ? '' : 'hidden'}">${esc(t('unsaved'))}</span>
       <span style="font-size:13px;color:var(--ink2)">${esc(t('editIn'))}</span><div class="elang" id="elang">${['ar', 'en', 'fr'].map((l) => `<button data-el="${l}" aria-pressed="${elang === l}">${l.toUpperCase()}</button>`).join('')}</div>
       <button class="btn b-ghost" id="adPrev">${esc(t('preview'))}</button><button class="btn b-ink" id="adSave">${esc(t('save'))}</button></div>
@@ -251,12 +261,13 @@ window.AXAdmin = (() => {
     document.documentElement.dir = ui === 'ar' ? 'rtl' : 'ltr';
     root().innerHTML = `<div class="login"><form id="lg"><a class="logo" href="#machine">AXION&nbsp;X1</a><h2 style="font-size:24px;margin:0">${esc(t('title'))}</h2>
       ${msg ? `<p class="note err">${esc(msg)}</p>` : ''}
-      ${AXStore.mode === 'php' ? `<label style="display:grid;gap:6px;font-weight:600;font-size:14px">${esc(t('password'))}<input type="password" id="lgPw" autocomplete="current-password" required></label><button class="btn b-ink">${esc(t('login'))}</button>` : ''}
+      ${AXStore.mode === 'supabase' ? `<label style="display:grid;gap:6px;font-weight:600;font-size:14px">Email<input type="email" id="lgMail" autocomplete="email" dir="ltr" required></label>` : ''}
+      ${AXStore.mode === 'php' || AXStore.mode === 'supabase' ? `<label style="display:grid;gap:6px;font-weight:600;font-size:14px">${esc(t('password'))}<input type="password" id="lgPw" autocomplete="current-password" required></label><button class="btn b-ink">${esc(t('login'))}</button>` : ''}
       <a href="#machine" style="font-size:14px">${esc(t('back'))}</a></form></div>`;
     const f = $('#lg');
     f.onsubmit = async (e) => {
       e.preventDefault();
-      try { await AXStore.login($('#lgPw').value); allowed = true; enter(); } catch (er) { loginView(t('wrong')); }
+      try { await AXStore.login($('#lgPw').value, $('#lgMail') ? $('#lgMail').value.trim() : ''); allowed = true; enter(); } catch (er) { loginView(t('wrong')); }
     };
   }
 
@@ -268,7 +279,7 @@ window.AXAdmin = (() => {
   async function open() {
     if (!isReady) { root().innerHTML = `<div class="login"><p>${esc(t('loading'))}</p></div>`; return; }
     if (allowed == null) allowed = AXStore.mode === 'static' ? true : await AXStore.canAdmin();
-    if (!allowed) return loginView(AXStore.mode === 'db' ? t('noRights') : '');
+    if (!allowed) return loginView(AXStore.mode === 'db' ? t('noRights') : AXStore.mode === 'static' ? '' : '');
     if (!W) enter(); else shell();
   }
 

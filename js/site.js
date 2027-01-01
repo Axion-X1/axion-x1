@@ -1,13 +1,13 @@
 /* AXION X1 — public site */
 (() => {
   const UI = {
-    en: { showK: 'Real CAD model', showT: 'Every part you see is a part of the real machine.', order: 'Order', kicker: 'Desktop CNC for printed circuit boards', getQuote: 'Get a quote', getSoftware: 'Download PCB Studio', drag: 'Drag to rotate', play: 'Auto-rotate', pause: 'Pause',
+    en: { insideT: 'Inside the machine', insideP: 'Close-ups rendered from the real AXION X1 model.', usesT: 'What you can make', tDealer: 'Dealer', newsT: 'Subscribe to our emails', newsB: 'Subscribe', shopT: 'Shop', shopP: 'Add what you need to the cart and send your order. We confirm price and delivery before you pay.', showK: 'Real CAD model', showT: 'Every part you see is a part of the real machine.', order: 'Order', kicker: 'Desktop CNC for printed circuit boards', getQuote: 'Get a quote', getSoftware: 'Download PCB Studio', drag: 'Drag to rotate', play: 'Auto-rotate', pause: 'Pause',
       v360t: 'Look at every side', v360p: 'Rendered from the real AXION X1 CAD model: every rail, screw and motor is where it sits on the machine.',
       flowT: 'From file to finished board in four steps', flowP: 'PCB Studio drives the whole job and tells you when to change a tool or connect the probe.',
       featT: 'Built for fine copper work', layT: 'One, two or four layers', layP: 'Double-sided boards flip on two registration pins. After each flip the tool hovers over holes already drilled so you can see the layers line up.',
       speedT: 'How long does a board take?', speedP: 'Complete jobs, set-up and tool changes included, calculated from real PCB Studio programs.',
       spA: 'Standard spindle, engraving at 150 mm/min', spB: '500 W brushless option, about 300 mm/min', holes: 'holes',
-      specT: 'Technical specifications', galT: 'Gallery', boxT: 'In the box', shopT: 'Tools and accessories', shopP: 'Select what you need and send it with your quote request.',
+      specT: 'Technical specifications', galT: 'Gallery', boxT: 'In the box',
       add: 'Add to request', added: 'In your request ✓', onReq: 'Price on request',
       faqT: 'Questions', ctT: 'Order or ask us anything', ctP: 'Tell us what you want to make. We answer with a price, delivery time and the right tools.',
       fName: 'Name', fMail: 'Email or phone', fType: 'Request', fOrg: 'Company / school (optional)', fMsg: 'Message', send: 'Send request', sending: 'Sending…',
@@ -19,13 +19,13 @@
       nav: [['view360', '360°'], ['workflow', 'How it works'], ['software', 'Software'], ['layers', 'Multi-layer'], ['specs', 'Specs'], ['shop', 'Accessories'], ['faq', 'FAQ']],
       dlBtn: 'Download for Windows', dlSoon: 'Request the installer', version: 'Version', price: 'Price',
       callouts: [['Rigid frame', '15 mm aluminium base and side walls'], ['Three handwheels', 'Move X, Y and Z by hand for set-up'], ['Front controls', 'E-stop, lit start and stop, probe jack']] },
-    ar: { showK: 'نموذج التصميم الحقيقي', showT: 'كل قطعة تراها هي قطعة من الماشينة الحقيقية.', order: 'اطلب الآن', kicker: 'ماشينة CNC مكتبية للدارات المطبوعة', getQuote: 'اطلب عرض سعر', getSoftware: 'حمّل PCB Studio', drag: 'اسحب للتدوير', play: 'تدوير تلقائي', pause: 'إيقاف',
+    ar: { insideT: 'من داخل الماشينة', insideP: 'صور مقرّبة مولّدة من نموذج AXION X1 الحقيقي.', usesT: 'ماذا يمكنك أن تصنع', tDealer: 'موزّع', newsT: 'اشترك في رسائلنا', newsB: 'اشترك', shopT: 'المتجر', shopP: 'أضف ما تحتاجه إلى السلة وأرسل طلبك. نؤكد السعر والتوصيل قبل أن تدفع.', showK: 'نموذج التصميم الحقيقي', showT: 'كل قطعة تراها هي قطعة من الماشينة الحقيقية.', order: 'اطلب الآن', kicker: 'ماشينة CNC مكتبية للدارات المطبوعة', getQuote: 'اطلب عرض سعر', getSoftware: 'حمّل PCB Studio', drag: 'اسحب للتدوير', play: 'تدوير تلقائي', pause: 'إيقاف',
       v360t: 'شاهدها من كل الجهات', v360p: 'صور مولّدة من نموذج التصميم الحقيقي لـ AXION X1: كل سكة ولولب ومحرك في مكانه الفعلي على الماشينة.',
       flowT: 'من الملف إلى اللوحة الجاهزة في أربع خطوات', flowP: 'يقود PCB Studio المهمة كاملة ويخبرك متى تغيّر الأداة أو توصل المجس.',
       featT: 'مصممة لأدق أعمال النحاس', layT: 'طبقة، طبقتان أو أربع', layP: 'تُقلب اللوحات ثنائية الوجه على مسماري تسجيل، وبعد كل قلب تحوم الأداة فوق ثقوب محفورة مسبقًا لترى تطابق الطبقات بعينك.',
       speedT: 'كم تستغرق اللوحة؟', speedP: 'مهام كاملة تشمل التجهيز وتغيير الأدوات، محسوبة من برامج PCB Studio حقيقية.',
       spA: 'المغزل القياسي، حفر بسرعة 150 مم/د', spB: 'خيار المغزل بدون فرش 500W، حوالي 300 مم/د', holes: 'ثقب',
-      specT: 'المواصفات التقنية', galT: 'معرض الصور', boxT: 'محتوى العلبة', shopT: 'الأدوات والإكسسوارات', shopP: 'اختر ما تحتاجه وأرسله مع طلب عرض السعر.',
+      specT: 'المواصفات التقنية', galT: 'معرض الصور', boxT: 'محتوى العلبة',
       add: 'أضف إلى الطلب', added: 'في طلبك ✓', onReq: 'السعر عند الطلب',
       faqT: 'أسئلة شائعة', ctT: 'اطلب أو اسألنا عن أي شيء', ctP: 'أخبرنا بما تريد صنعه، ونرد عليك بالسعر ومدة التسليم والأدوات المناسبة.',
       fName: 'الاسم', fMail: 'البريد أو الهاتف', fType: 'نوع الطلب', fOrg: 'الشركة / المؤسسة (اختياري)', fMsg: 'الرسالة', send: 'أرسل الطلب', sending: 'جارٍ الإرسال…',
@@ -37,13 +37,13 @@
       nav: [['view360', '360°'], ['workflow', 'طريقة العمل'], ['software', 'البرنامج'], ['layers', 'الطبقات'], ['specs', 'المواصفات'], ['shop', 'الإكسسوارات'], ['faq', 'الأسئلة']],
       dlBtn: 'تحميل لنظام Windows', dlSoon: 'اطلب ملف التثبيت', version: 'الإصدار', price: 'السعر',
       callouts: [['هيكل صلب', 'قاعدة وجدران ألمنيوم 15 مم'], ['ثلاثة مقابض يدوية', 'حرّك X و Y و Z يدويًا أثناء التجهيز'], ['لوحة تحكم أمامية', 'زر طوارئ، تشغيل وإيقاف مضيئان، مقبس المجس']] },
-    fr: { showK: 'Vrai modèle CAO', showT: 'Chaque pièce visible est une pièce de la vraie machine.', order: 'Commander', kicker: 'CNC de bureau pour circuits imprimés', getQuote: 'Demander un devis', getSoftware: 'Télécharger PCB Studio', drag: 'Glissez pour tourner', play: 'Rotation auto', pause: 'Pause',
+    fr: { insideT: 'Au cœur de la machine', insideP: 'Gros plans rendus à partir du vrai modèle AXION X1.', usesT: 'Ce que vous pouvez fabriquer', tDealer: 'Revendeur', newsT: 'Abonnez-vous à nos e-mails', newsB: 'S’abonner', shopT: 'Boutique', shopP: 'Ajoutez ce qu’il vous faut au panier et envoyez la commande. Prix et livraison confirmés avant paiement.', showK: 'Vrai modèle CAO', showT: 'Chaque pièce visible est une pièce de la vraie machine.', order: 'Commander', kicker: 'CNC de bureau pour circuits imprimés', getQuote: 'Demander un devis', getSoftware: 'Télécharger PCB Studio', drag: 'Glissez pour tourner', play: 'Rotation auto', pause: 'Pause',
       v360t: 'Sous tous les angles', v360p: 'Rendu à partir du vrai modèle CAO de l’AXION X1 : chaque rail, vis et moteur est à sa place réelle.',
       flowT: 'Du fichier à la carte finie en quatre étapes', flowP: 'PCB Studio pilote tout le travail et vous dit quand changer d’outil ou brancher la sonde.',
       featT: 'Conçue pour le cuivre fin', layT: 'Une, deux ou quatre couches', layP: 'Le double face se retourne sur deux pions. Après chaque retournement, l’outil survole des trous déjà percés pour vérifier l’alignement.',
       speedT: 'Combien de temps pour une carte ?', speedP: 'Travaux complets, réglage et changements d’outil compris, calculés à partir de vrais programmes PCB Studio.',
       spA: 'Broche standard, gravure à 150 mm/min', spB: 'Option sans balais 500 W, environ 300 mm/min', holes: 'trous',
-      specT: 'Caractéristiques techniques', galT: 'Galerie', boxT: 'Dans la boîte', shopT: 'Outils et accessoires', shopP: 'Choisissez ce qu’il vous faut et envoyez-le avec votre demande.',
+      specT: 'Caractéristiques techniques', galT: 'Galerie', boxT: 'Dans la boîte',
       add: 'Ajouter à la demande', added: 'Dans votre demande ✓', onReq: 'Prix sur demande',
       faqT: 'Questions', ctT: 'Commandez ou posez-nous vos questions', ctP: 'Dites-nous ce que vous voulez fabriquer : nous répondons avec un prix, un délai et les bons outils.',
       fName: 'Nom', fMail: 'E-mail ou téléphone', fType: 'Demande', fOrg: 'Entreprise / école (facultatif)', fMsg: 'Message', send: 'Envoyer', sending: 'Envoi…',
@@ -73,6 +73,7 @@
   };
   const TOOL = TOOLS.vbit;
 
+  const PIC = {"soft": "<path d=\"M4 5h16v11H4z\"/><path d=\"M8 20h8M12 16v4\"/>", "lang": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"/>", "price": "<path d=\"M20 12 12 20l-8-8V4h8z\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/>", "alu": "<path d=\"M3 17l9 4 9-4V7l-9-4-9 4z\"/><path d=\"M3 7l9 4 9-4M12 11v10\"/>"};
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   let lang = 'en', C = null;
@@ -80,7 +81,6 @@
   if (!UI[lang]) lang = (navigator.language || '').startsWith('ar') ? 'ar' : (navigator.language || '').startsWith('fr') ? 'fr' : 'en';
   const T = (k) => UI[lang][k] ?? UI.en[k] ?? k;
   const L = (o) => (o == null ? '' : typeof o === 'string' || typeof o === 'number' ? String(o) : o[lang] || o.en || '');
-  const picked = new Set();
 
   /* merge saved content over defaults (keeps new default keys) */
   function merge(base, over) {
@@ -101,17 +101,14 @@
     document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = T(el.dataset.t); });
     document.querySelectorAll('#langs button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.l === lang));
 
-    const ann = $('#ann');
-    ann.classList.toggle('hidden', !(s.announce && s.announce.on && L(s.announce.text)));
-    ann.innerHTML = '<b>●</b> ' + esc(L(s.announce && s.announce.text));
 
-    $('#nav').innerHTML = T('nav').map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join('');
-    $('#heroTitle').textContent = L(d.hero.title);
-    $('#heroSub').textContent = L(d.hero.sub);
+    $('#nav').innerHTML = (d.categories || []).map((c) => c.id === 'software' ? `<a href="#software">${esc(L(c.n))}</a>` : `<a href="#shop" data-cat="${esc(c.id)}">${esc(L(c.n))}</a>`).join('') + T('nav').filter(([id]) => ['view360', 'workflow', 'faq'].includes(id)).map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join('');
     $('#price').innerHTML = s.priceMachine ? `${esc(T('price'))}: <b>${esc(s.priceMachine)} ${esc(s.currency)}</b>` : esc(L(s.priceNote));
-    if (d.hero.img) $('#heroImg').src = d.hero.img;
     $('#stats').innerHTML = d.stats.map((x) => `<div class="stat"><b><bdi dir="ltr">${esc(x.v)}</bdi><small>${esc(x.u)}</small></b><span>${esc(L(x.l))}</span></div>`).join('');
 
+    $('#promises').innerHTML = (d.promises || []).map((x) => `<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${PIC[x.i] || PIC.soft}</svg>${esc(L(x.t))}</li>`).join('');
+    $('#insg').innerHTML = (d.inside || []).map((x) => `<figure class="ins"><img src="${esc(x.img)}" alt="${esc(L(x.t))}" loading="lazy"><figcaption><b>${esc(L(x.t))}</b>${esc(L(x.d))}</figcaption></figure>`).join('');
+    $('#usg').innerHTML = (d.uses || []).map((x, i) => `<article class="use u${i % 4}"><img src="${esc(x.img)}" alt="" loading="lazy"><div><h3>${esc(L(x.t))}</h3><p>${esc(L(x.d))}</p></div></article>`).join('');
     $('#callouts').innerHTML = T('callouts').map(([a, b]) => `<li><b>${esc(a)}</b>${esc(b)}</li>`).join('');
 
     /* workflow tabs */
@@ -147,15 +144,11 @@
     $('#times').innerHTML = d.times.map((t) => `<div class="trow"><div><b><bdi dir="ltr">${esc(t.s)}</bdi></b><br><small style="color:var(--ink2)">${esc(t.h)} ${esc(T('holes'))}</small></div>
       <div class="bars"><div class="bar a" style="width:${Math.max(18, (t.a / max) * 100)}%"><bdi dir="ltr">${esc(t.a)} min</bdi></div><div class="bar b" style="width:${Math.max(18, (t.b / max) * 100)}%"><bdi dir="ltr">${esc(t.b)} min</bdi></div></div></div>`).join('');
 
-    $('#specGrid').innerHTML = d.specs.map((g) => `<section><h3>${esc(L(g.g))}</h3><dl>${g.rows.map((r) => `<div><dt><bdi>${esc(L(r[0]))}</bdi></dt><dd><bdi>${esc(L(r[1]))}</bdi></dd></div>`).join('')}</dl></section>`).join('');
 
     $('#gal').innerHTML = d.gallery.map((g, i) => `<button data-i="${i}"><img src="${esc(g.img)}" alt="${esc(L(g.t))}" loading="lazy"><span>${esc(L(g.t))}</span></button>`).join('');
 
     $('#box').innerHTML = d.box.map((b) => `<li>${esc(L(b))}</li>`).join('');
-    $('#prods').innerHTML = d.products.map((p) => `<article class="prod"><div class="pic">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : (TOOLS[p.id] || TOOL)}</div>
-      <span class="chip" style="align-self:flex-start">${esc(L(p.tag))}</span><h3><bdi>${esc(L(p.name))}</bdi></h3>
-      <div class="pr">${p.price ? esc(p.price) + ' ' + esc(s.currency) : `<span style="font-weight:500;color:var(--ink2)">${esc(T('onReq'))}</span>`}</div>
-      <button data-id="${esc(p.id)}" aria-pressed="${picked.has(p.id)}">${esc(picked.has(p.id) ? T('added') : T('add'))}</button></article>`).join('');
+    if (window.AXShop) AXShop.render(d, lang, T, L, esc);
 
     $('#faqList').innerHTML = d.faq.map((f) => `<details><summary>${esc(L(f.q))}</summary><p>${esc(L(f.a))}</p></details>`).join('');
 
@@ -167,14 +160,15 @@
     $('#ci').innerHTML = ci.join('');
     $('#fEmail').innerHTML = s.email ? `<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>` : '';
     $('#fPhone').innerHTML = s.phone ? `<a href="tel:${esc(s.phone.replace(/\s/g, ''))}" dir="ltr">${esc(s.phone)}</a>` : '';
+    $('#fWa').innerHTML = s.whatsapp ? `<a href="https://wa.me/${esc(s.whatsapp.replace(/\D/g, ''))}" target="_blank" rel="noopener">WhatsApp <bdi dir="ltr">${esc(s.whatsapp)}</bdi></a>` : '';
     $('#yr').textContent = new Date().getFullYear();
     showItems();
   }
 
   function showItems() {
     const box = $('#fItems');
-    if (!picked.size) { box.classList.add('hidden'); return; }
-    const names = C.products.filter((p) => picked.has(p.id)).map((p) => L(p.name));
+    const names = window.AXShop ? AXShop.cartNames() : [];
+    if (!names.length) { box.classList.add('hidden'); return; }
     box.classList.remove('hidden');
     box.textContent = T('items') + ' ' + names.join(' · ');
   }
@@ -213,12 +207,7 @@
       lang = b.dataset.l; try { localStorage.setItem('ax_lang', lang); } catch (er) {}
       render();
     };
-    $('#prods').onclick = (e) => {
-      const b = e.target.closest('button[data-id]'); if (!b) return;
-      const id = b.dataset.id; picked.has(id) ? picked.delete(id) : picked.add(id);
-      b.setAttribute('aria-pressed', picked.has(id)); b.textContent = picked.has(id) ? T('added') : T('add');
-      showItems();
-    };
+
     $('#gal').onclick = (e) => {
       const b = e.target.closest('button'); if (!b) return;
       const g = C.gallery[+b.dataset.i]; $('#lbImg').src = g.img; $('#lbImg').alt = L(g.t);
@@ -240,17 +229,18 @@
     $('#form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const note = $('#fNote'), btn = e.submitter || $('#form button[type=submit]');
-      const m = { name: $('#fName').value.trim(), contact: $('#fMail').value.trim(), type: $('#fType').value, org: $('#fOrg').value.trim(), message: $('#fMsg').value.trim(), items: C.products.filter((p) => picked.has(p.id)).map((p) => L(p.name)), lang };
+      const m = { name: $('#fName').value.trim(), contact: $('#fMail').value.trim(), type: $('#fType').value, org: $('#fOrg').value.trim(), message: $('#fMsg').value.trim(), items: window.AXShop ? AXShop.cartNames() : [], lang };
       note.classList.remove('hidden', 'err');
       if (!m.name || !m.contact) { note.classList.add('err'); note.textContent = T('need'); return; }
       btn.disabled = true; btn.textContent = T('sending');
       try {
         await AXStore.sendMessage(m);
-        note.textContent = T('sent'); e.target.reset(); picked.clear(); render();
+        note.textContent = T('sent'); e.target.reset(); if (window.AXShop) AXShop.clearCart(); render();
       } catch (er) {
         const body = `${m.name}\n${m.contact}\n${m.org}\n${m.type}\n\n${m.message}\n\n${m.items.join(', ')}`;
         const href = `mailto:${C.settings.email}?subject=${encodeURIComponent('AXION X1 — ' + m.type)}&body=${encodeURIComponent(body)}`;
         note.classList.add('err');
+        if (er && er.server) { note.textContent = er.message; btn.disabled = false; btn.textContent = T('send'); return; }
         note.innerHTML = `${esc(T('offline'))} <b dir="ltr">${esc(C.settings.email)}</b> · <a href="${esc(href)}" style="font-weight:700">${esc(T('mailIt'))}</a>`;
       }
       btn.disabled = false; btn.textContent = T('send');
@@ -266,6 +256,8 @@
   }
 
   window.AXSite = {
+    showItems: () => showItems(),
+    prefill(name, contact) { if (name && !$('#fName').value) $('#fName').value = name; if (contact && !$('#fMail').value) $('#fMail').value = contact; },
     get content() { return C; },
     get defaults() { return window.AX_DEFAULTS; },
     merge,
@@ -283,6 +275,7 @@
       const saved = await AXStore.loadContent();
       if (saved) { C = merge(window.AX_DEFAULTS, saved); render(); }
     } catch (e) { /* defaults stay */ }
+    if (window.AXShop) AXShop.initAuth();
     if (window.AXAdmin) window.AXAdmin.ready();
   }
   start();

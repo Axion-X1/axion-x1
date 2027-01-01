@@ -14,36 +14,46 @@
 </head>
 <body>
 <div id="site">
-  <div class="ann" id="ann"></div>
+  <div class="ann" id="ann" role="region" aria-label="News">
+    <button class="annb" id="annPrev" aria-label="Previous">‹</button>
+    <p id="annText" aria-live="polite"></p>
+    <button class="annb" id="annNext" aria-label="Next">›</button>
+  </div>
   <header class="top">
-    <div class="wrap">
+    <div class="wrap row1">
       <a class="logo" href="#machine" aria-label="AXION X1">
         <i><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M4 20 12 4l8 16" stroke="#0bb4c8"/><path d="M7.5 14h9" stroke="#ffc635"/><circle cx="12" cy="4" r="1.6" fill="#ff5a36" stroke="none"/></svg></i>
         <span>AXION&nbsp;X1</span>
       </a>
-      <nav class="main" id="nav"></nav>
+      <span class="sp1"></span>
+      <span class="region" id="region"></span>
       <div class="langs" id="langs" role="group" aria-label="Language">
         <button data-l="ar">عربي</button><button data-l="en">EN</button><button data-l="fr">FR</button>
       </div>
-      <a class="btn b-ink cta" href="#contact" data-t="order">Order</a>
+      <button class="ic" id="icSearch" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+      <button class="ic" id="icUser" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><b id="userDot" class="hidden"></b></button>
+      <button class="ic" id="icCart" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><b id="cartCount" class="hidden">0</b></button>
     </div>
+    <div class="wrap row2"><nav class="main" id="nav"></nav></div>
   </header>
 
   <section class="hero" id="machine">
     <div class="wrap">
-      <div>
-        <span class="chip" data-t="kicker">Desktop CNC for printed circuit boards</span>
-        <h1 id="heroTitle">Your PCB lab, on your desk.</h1>
-        <p class="sub" id="heroSub"></p>
+      <div class="slider" id="slider" aria-roledescription="carousel">
+        <div class="slides" id="slides"></div>
+        <button class="sarr prev" id="sPrev" aria-label="Previous slide">‹</button>
+        <button class="sarr next" id="sNext" aria-label="Next slide">›</button>
+        <div class="dots" id="sDots" role="tablist"></div>
+      </div>
+      <div class="herobar">
+        <div class="price" id="price"></div>
         <div class="acts">
           <a class="btn b-cyan" href="#contact" data-t="getQuote">Get a quote</a>
           <a class="btn b-ghost" href="#software" data-t="getSoftware">Download PCB Studio</a>
         </div>
-        <div class="price" id="price"></div>
       </div>
-      <div class="hero-img"><img id="heroImg" src="img/hero_light.webp" alt="AXION X1 desktop PCB milling machine" fetchpriority="high"></div>
     </div>
-    <div class="wrap wide1"><div class="stats" id="stats"></div></div>
+    <div class="wrap wide1"><div class="stats" id="stats"></div><ul class="promises" id="promises"></ul></div>
   </section>
 
   <section class="band spin" id="view360">
@@ -65,6 +75,14 @@
         <p data-t="v360p">Rendered from the real AXION X1 CAD model: every rail, screw and motor is where it sits on the machine.</p>
         <ul id="callouts"></ul>
       </div>
+    </div>
+  </section>
+
+  <section class="band inside" id="inside">
+    <div class="wrap">
+      <h2 data-t="insideT">Inside the machine</h2>
+      <p class="lead" data-t="insideP">Close-ups rendered from the real AXION X1 model.</p>
+      <div class="grid insg" id="insg"></div>
     </div>
   </section>
 
@@ -109,6 +127,13 @@
     </div>
   </section>
 
+  <section class="band uses" id="uses">
+    <div class="wrap">
+      <h2 data-t="usesT">What you can make</h2>
+      <div class="grid usg" id="usg"></div>
+    </div>
+  </section>
+
   <section class="band" id="speed">
     <div class="wrap">
       <h2 data-t="speedT">How long does a board take?</h2>
@@ -118,12 +143,6 @@
     </div>
   </section>
 
-  <section class="band" id="specs" style="padding-top:0">
-    <div class="wrap">
-      <h2 data-t="specT">Technical specifications</h2>
-      <div class="grid specs" id="specGrid"></div>
-    </div>
-  </section>
 
   <section class="band" id="gallery" style="padding-top:0">
     <div class="wrap">
@@ -133,13 +152,12 @@
   </section>
 
   <section class="band boxshop" id="shop">
-    <div class="wrap bs">
-      <div class="boxl"><h3 data-t="boxT">In the box</h3><ul id="box"></ul></div>
-      <div>
-        <h2 data-t="shopT">Tools and accessories</h2>
-        <p class="lead" data-t="shopP">Select what you need and send it with your quote request.</p>
-        <div class="grid prods" id="prods"></div>
-      </div>
+    <div class="wrap">
+      <h2 data-t="shopT">Shop</h2>
+      <p class="lead" data-t="shopP">Add what you need to the cart and send your order. We confirm price and delivery before you pay.</p>
+      <div class="cats" id="cats" role="tablist"></div>
+      <div class="grid prods" id="prods"></div>
+      <div class="boxl" style="margin-top:28px"><h3 data-t="boxT">In the box</h3><ul id="box"></ul></div>
     </div>
   </section>
 
@@ -164,7 +182,7 @@
         </div>
         <div class="two">
           <label><span data-t="fType">Request</span>
-            <select id="fType"><option value="order" data-t="tOrder">Order AXION X1</option><option value="quote" data-t="tQuote">Quote</option><option value="support" data-t="tSupport">Support</option><option value="other" data-t="tOther">Other</option></select></label>
+            <select id="fType"><option value="order" data-t="tOrder">Order AXION X1</option><option value="quote" data-t="tQuote">Quote</option><option value="support" data-t="tSupport">Support</option><option value="dealer" data-t="tDealer">Dealer</option><option value="other" data-t="tOther">Other</option></select></label>
           <label><span data-t="fOrg">Company / school (optional)</span><input id="fOrg" autocomplete="organization"></label>
         </div>
         <label><span data-t="fMsg">Message</span><textarea id="fMsg"></textarea></label>
@@ -177,20 +195,34 @@
 
   <footer>
     <div class="wrap">
-      <div><a class="logo" href="#machine" style="color:#fff">AXION&nbsp;X1</a><p style="margin-top:10px" data-t="foot">Desktop CNC and PCB Studio software for printed circuit boards.</p></div>
-      <div><h4 data-t="fProd">Product</h4><a href="#view360" data-t="n360">360° view</a><a href="#specs" data-t="nSpecs">Specifications</a><a href="#shop" data-t="nShop">Accessories</a></div>
-      <div><h4 data-t="fSoft">Software</h4><a href="#software">PCB Studio</a><a href="#layers" data-t="nLayers">Multi-layer</a><a href="#faq" data-t="nFaq">Questions</a></div>
-      <div><h4 data-t="fCo">Contact</h4><span id="fEmail"></span><span id="fPhone"></span></div>
+      <nav class="flinks" id="flinks"></nav>
+      <form class="news" id="news" novalidate>
+        <h4 data-t="newsT">Subscribe to our emails</h4>
+        <div class="nrow"><input id="newsMail" type="email" autocomplete="email" aria-label="Email" placeholder="Email"><button class="btn b-sun" data-t="newsB">Subscribe</button></div>
+        <p id="newsNote" class="hidden" role="status"></p>
+      </form>
+      <div class="fcols">
+        <div><a class="logo" href="#machine" style="color:#fff">AXION&nbsp;X1</a><p style="margin-top:10px" data-t="foot">Desktop CNC and PCB Studio software for printed circuit boards.</p></div>
+        <div><h4 data-t="fProd">Product</h4><a href="#view360" data-t="n360">360° view</a><a href="#gallery" data-t="galT">Gallery</a><a href="#shop" data-t="nShop">Shop</a></div>
+        <div><h4 data-t="fSoft">Software</h4><a href="#software">PCB Studio</a><a href="#layers" data-t="nLayers">Multi-layer</a><a href="#faq" data-t="nFaq">Questions</a></div>
+        <div><h4 data-t="fCo">Contact</h4><span id="fEmail"></span><span id="fPhone"></span><span id="fWa"></span></div>
+      </div>
       <div class="bot"><span>© <span id="yr"></span> AXION X1</span><a href="#admin-panel" style="display:inline" data-t="admin">Admin</a></div>
     </div>
   </footer>
 </div>
 
 <div id="admin" class="hidden"></div>
+<div id="ov" class="ov hidden"></div>
+<aside id="drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="drT"></aside>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true"></div>
 <div id="lb" class="lb hidden" role="dialog" aria-modal="true"><img id="lbImg" alt=""><button id="lbClose" aria-label="Close">✕</button></div>
 
+<script src="js/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
 <script src="js/content.js"></script>
 <script src="js/store.js"></script>
+<script src="js/shop.js"></script>
 <script src="js/site.js"></script>
 <script src="js/admin.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
